@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f19"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="0.5" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="300" rx="20"/></clipPath>
+    <style>
+      .t { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .name { font-size: 64px; font-weight: 800; fill: #f8fafc; letter-spacing: -1.5px; }
+      .role { font-size: 24px; font-weight: 500; fill: #94a3b8; }
+      .chip { font-size: 15px; font-weight: 600; fill: #e2e8f0; }
+      .fade { opacity: 0; animation: in 0.9s ease-out forwards; }
+      .d1 { animation-delay: 0.1s; } .d2 { animation-delay: 0.35s; } .d3 { animation-delay: 0.6s; }
+      @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+      .g1 { animation: drift1 9s ease-in-out infinite alternate; }
+      .g2 { animation: drift2 11s ease-in-out infinite alternate; }
+      @keyframes drift1 { to { transform: translate(-120px, 40px); } }
+      @keyframes drift2 { to { transform: translate(140px, -30px); } }
+      .line { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.4s ease-out 0.4s forwards; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle class="g1" cx="980" cy="60" r="260" fill="url(#glow1)"/>
+    <circle class="g2" cx="760" cy="300" r="240" fill="url(#glow2)"/>
+
+    <!-- línea de "señal" estilo gráfica -->
+    <path class="line" d="M640 230 L700 210 L740 222 L790 170 L840 186 L880 130 L930 150 L980 96 L1030 118 L1080 70 L1140 84"
+          fill="none" stroke="url(#accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="pulse" cx="1140" cy="84" r="6" fill="#22c55e"/>
+  </g>
+
+  <g class="t">
+    <text class="name fade d1" x="70" y="140">Felipe Amorocho</text>
+    <rect class="fade d1" x="72" y="160" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+    <text class="role fade d2" x="70" y="205">UI/UX &amp; Motion · Full-stack · Automatizaciones con IA</text>
+
+    <g class="fade d3">
+      <rect x="70" y="232" width="232" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <circle class="pulse" cx="90" cy="249" r="5" fill="#22c55e"/>
+      <text class="chip" x="104" y="254">Software Eng. @ ChubAI</text>
+      <rect x="314" y="232" width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text class="chip" x="334" y="254">📍 Bogotá, CO</text>
+    </g>
+  </g>
+</svg>

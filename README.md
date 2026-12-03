@@ -1,17 +1,11 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Felipe Amorocho — UI/UX & Motion · Full-stack · Automatizaciones con IA" />
+</p>
 
-<img src="https://elpipe.pro/3.0.jpeg" width="120" alt="Felipe Amorocho" />
-
-# Felipe Amorocho
-
-**UI/UX & Motion · Full-stack · Automatizaciones con IA**
-
-Software Engineer en **ChubAI** · Ingeniería de Software, U. de Cartagena
-
-<a href="https://elpipe.pro"><img src="https://img.shields.io/badge/elpipe.pro-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web" /></a>
-<a href="https://linkedin.com/in/felipeamorocho"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-
-</div>
+<p align="center">
+  <a href="https://elpipe.pro"><img src="https://img.shields.io/badge/elpipe.pro-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web" /></a>
+  <a href="https://linkedin.com/in/felipeamorocho"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 ---
 
@@ -39,6 +33,19 @@ Software Engineer en **ChubAI** · Ingeniería de Software, U. de Cartagena
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
 </p>
 
+### 📈 Actividad
+
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="Actividad de las últimas 52 semanas" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <img src="assets/snake.svg" width="100%" alt="Serpiente comiéndose el calendario de contribuciones" />
+  </picture>
+</p>
+
 ### 🚀 Proyectos
 
 | | Proyecto | Qué es |
@@ -49,8 +56,4 @@ Software Engineer en **ChubAI** · Ingeniería de Software, U. de Cartagena
 | ✅ | **[TaskFlow](https://github.com/Felipe8-dev/gestor-tareas-hexagonal)** · [`demo`](https://gestor-tareas-hexagonal.vercel.app) | Kanban con arquitectura hexagonal: Django + Angular |
 | 🏍️ | **MotoYa** · [`prototipo`](https://motoya-app-prototipo-git-master-pipe1.vercel.app) | Domicilios en moto para ciudades intermedias |
 
-<div align="center">
-
-<sub>📍 Bogotá, Colombia · GMT-5 · Abierto a proyectos de diseño, desarrollo y automatización</sub>
-
-</div>
+<p align="center"><sub>Abierto a proyectos de diseño, desarrollo y automatización</sub></p>
