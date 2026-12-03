@@ -61,8 +61,8 @@
       <rect x="70" y="232" width="232" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
       <circle class="pulse" cx="90" cy="249" r="5" fill="#22c55e"/>
       <text class="chip" x="104" y="254">Software Eng. @ ChubAI</text>
-      <rect x="314" y="232" width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
-      <text class="chip" x="334" y="254">📍 Bogotá, CO</text>
+      <rect x="314" y="232" width="178" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text class="chip" x="334" y="254">📍 Magangué, CO</text>
     </g>
   </g>
 </svg>
