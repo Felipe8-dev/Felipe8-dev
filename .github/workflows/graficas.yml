@@ -1,4 +1,4 @@
-name: Actualizar gráficas
+name: Actualizar serpiente
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/graficas.yml"]
+    paths: [".github/workflows/graficas.yml"]
 
 permissions:
   contents: write
@@ -16,12 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Gráfica de actividad
-        run: python3 scripts/activity.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USER: ${{ github.repository_owner }}
 
       - name: Serpiente de contribuciones
         uses: Platane/snk/svg-only@v3

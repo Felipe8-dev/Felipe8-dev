@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Felipe Amorocho — UI/UX & Motion · Full-stack · Automatizaciones con IA" />
+  <img src="assets/proceso.svg" width="100%" alt="Mi proceso: diseño, motion, código y automatización" />
 </p>
 
 <p align="center">
@@ -31,12 +31,6 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-</p>
-
-### 📈 Actividad
-
-<p align="center">
-  <img src="assets/activity.svg" width="100%" alt="Actividad de las últimas 52 semanas" />
 </p>
 
 <p align="center">
